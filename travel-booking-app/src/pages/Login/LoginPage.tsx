@@ -2,7 +2,7 @@ import { useNavigate } from "react-router-dom";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 import { loginUser } from "../../api/auth";
-import InputField from "../../components/UI/InputField";
+import InputField from "../../components/InputField";
 import styles from "./LoginPage.module.css";
 
 const LoginPage = () => {
