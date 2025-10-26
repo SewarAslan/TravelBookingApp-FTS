@@ -1,12 +1,14 @@
 import axios from "axios";
 import { LoginRequest, LoginResponse } from "../models/Auth";
 
-const API_URL =
-  "https://app-hotel-reservation-webapi-uae-dev-001.azurewebsites.net";
+const BASE_URL = "https://hotel.foothilltech.net";
 
-export const login = async (
+export const loginUser = async (
   credentials: LoginRequest
 ): Promise<LoginResponse> => {
-  const response = await axios.post(`${API_URL}/auth/login`, credentials);
+  const response = await axios.post(
+    `${BASE_URL}/api/auth/authenticate`,
+    credentials
+  );
   return response.data;
 };
